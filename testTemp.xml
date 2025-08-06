@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+
+    <test verbose="2" preserve-order="true" name="ATB13xApiAutomation">
+
+        <classes>
+
+
+            <class name="com.mahima.sample.testNg.testNg_testcase">
+                <methods>
+
+                    <include name="tc1_valid"/>
+                    <include name="tc2_invalid"/>
+                    <include name="tc3_invalid"/>
+                </methods>
+
+
+            </class>
+
+        </classes>
+
+    </test></suite>
