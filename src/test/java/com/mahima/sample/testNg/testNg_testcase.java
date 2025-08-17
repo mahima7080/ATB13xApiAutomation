@@ -4,9 +4,11 @@ import io.restassured.RestAssured;
 import org.testng.annotations.Test;
 
 public class testNg_testcase {
-
+// complete link https://api.zippopotam.us/IN/560016
     String pincode;
     @Test
+
+    //use testng.xml
     void tc1_valid()
     {
         pincode="110001";

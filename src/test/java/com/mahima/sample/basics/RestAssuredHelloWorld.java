@@ -1,4 +1,4 @@
-package com.mahima.sample;
+package com.mahima.sample.basics;
 
 import io.restassured.RestAssured;
 

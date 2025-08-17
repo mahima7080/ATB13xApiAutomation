@@ -1,8 +1,8 @@
-package com.mahima.sample;
+package com.mahima.sample.basics;
 
 import io.restassured.RestAssured;
 
-public class RestAssuredLab1 {
+public class RestAssuredLab1_ping {
     public static void main(String[] args) {
 
 //gherkin syntax ,bbd stlye or building pattern.

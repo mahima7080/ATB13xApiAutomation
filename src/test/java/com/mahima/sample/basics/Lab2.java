@@ -1,4 +1,4 @@
-package com.mahima.sample;
+package com.mahima.sample.basics;
 
 import io.restassured.RestAssured;
 
@@ -12,6 +12,9 @@ public class Lab2 {
         // Given() -> Pre Req. - URL, Headers, Auth, Body....
         // When() -> HTTP method? - GET/POST/PUT/PATCH, DELETE...
         // Then() -> Validation -> 200 oK, firstname == PRAMOD
+
+
+        //complete link   -> https://api.zippopotam.us/IN/560016
 
         System.out.println("enter the pincode");
         Scanner sc = new Scanner(System.in);
